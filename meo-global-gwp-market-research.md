@@ -97,14 +97,15 @@
 | **미국** | 판촉물 시장 $27.1B(세계 최대), 체험 마케팅 세계 1위(26.8%), 고급 선물 시장 최대, 굿즈 판매 문화 가장 강함. 리스크: 중국산 관세 | 충분 | **1순위** |
 | **영국** | 유럽 대형 판촉물 시장 중 성장 1위(+8%), 유럽 체험 마케팅 주도국, 영어권 | 충분 | **1순위** |
 | **UAE·사우디** | 고급 선물 고성장국(UAE), 중동 체험 마케팅이 관광·행사로 성장 | 보통 | **1순위** |
-| 싱가포르 | 동남아 지역 본부·에이전시 거점. **이번 조사에서 수치 확인 못함** | 부족 | 가설 단계 (테스트로 검증) |
+| **싱가포르** | 동남아 지역 본부·에이전시 거점. 범용 굿즈 포화로 기업들이 큐레이션 선물로 이동 중 (8-2 참고) | 보통 | **1순위** (후속 조사로 격상) |
 | 프랑스 | 판촉물 $1.65B, 유럽 체험 마케팅 주도국 중 하나. 프랑스어 필요 | 보통 | 2순위 |
 | 독일 | 유럽 최대 판촉물 시장($2.97B)이지만 3년 연속 감소. 콜드메일 규제 엄격 | 충분 | 3순위 |
-| 호주 | 판촉물 약 $1.07B. 소기업 판촉 예산 축소(저가 시장 위축) | 보통 | 프리미엄만 가능성 |
-| 일본·태국·말레이시아 | **프리미엄 굿즈 관련 수치 확인 못함** | 부족 | 추가 조사 필요 |
+| 호주·뉴질랜드 | 브랜드 굿즈 총지출 $9B (PPAI·Oxford Economics). 품질·지속가능성 중심으로 이동, 저가 예산은 축소 (8-6 참고) | 충분 | 2순위 (상향) |
+| 일본 | 선물 시장 11.6조 엔(+3.4%), 법인 판촉 선물 활기. 노벨티만의 규모는 유료 보고서에만 있음 (8-3 참고) | 보통 | 2순위 |
+| 태국·말레이시아 | 프리미엄 굿즈 공개 수치 없음. 기업 선물 예산이 기프트카드로 많이 감 (8-4 참고) | 부족 | 2순위, 테스트로 판단 |
 
 ### 규제·관세 (지난 조사에서 유지되는 내용)
-- **미국:** 중국산 제품 관세가 2026년 여러 번 바뀜. 실제 세율은 미국 무역대표부·관세청 공지로 확인 필요. 프리미엄은 관세를 흡수할 여지가 저가보다 큼
+- **미국:** 미국 공식 관세표로 품목별 세율을 확인함 → 8장 참고. 프리미엄은 관세를 흡수할 여지가 저가보다 큼
 - **EU:** 포장재 규정(PPWR)이 2026년 8월 12일부터 적용되어 과대 포장 키트·선물 세트를 제한. 프리미엄 패키지 설계 시 필수 고려. 대신 "규정까지 챙기는 프리미엄"은 차별점
 - **EU €150 면세 폐지 (2026년 7월):** B2C 소포만 해당, B2B 대량 화물은 무관
 
@@ -128,7 +129,114 @@
 
 ---
 
+## 8. 추가 확인 결과 (2026-12-10, 미확인 항목 후속 조사)
+
+### 8-1. 미국 관세: 공식 관세표로 확인 완료
+미국 국제무역위원회(USITC)의 공식 관세표(HTS)와 중국산 301조 대상 목록(2026년 7월 28일 갱신본)을 직접 조회했습니다.
+
+**중국산에 붙는 관세 구조 (2026년 12월 기준 관세표):**
+1. 기본 관세 (품목별, 0~17.6%)
+2. **+12.5%**: 신규 301조 "강제노동" 관세 (9903.05.31). **중국만이 아니라 베트남·태국도 +12.5%, 말레이시아·인도네시아 +10%, 한국·일본은 최저 12.5% 보장 방식**으로 거의 모든 나라에 붙음
+3. **+25% 또는 +7.5%**: 중국에만 붙는 기존 301조 관세. 품목이 목록에 있을 때만 (목록 3 = 25%, 목록 4A = 7.5%)
+4. 참고: 관세표에 중국·홍콩산 +10% 항목(9903.01.24)이 아직 남아 있으나, 2026년 2월 대법원 판결 이후 징수 중단으로 보도됨 → **통관사 확인 필요**
+5. 예정: 미국 무역대표부가 2026년 12월 3일 중국산에 최대 20%(대안 40%) 추가를 제안. 2027년 1월 5일까지 의견 수렴 중이라 **아직 시행 아님**
+
+**ME,O 주요 품목별 (대표 HS 코드 기준, 실제 분류는 통관사 확인 필요):**
+
+| 품목 | 대표 HS 코드 | 기본 관세 | 중국 전용 301조 | 중국산 합계 (추정) | 베트남산 합계 (추정) |
+|---|---|---|---|---|---|
+| 파우치·토트백 | 4202.92 | 7~17.6% | **+25%** (목록 3) | 약 44.5~55% | 약 19.5~30% |
+| 거울 | 7009.92 | 6.5% 내외 | **+25%** (목록 3) | 약 44% | 약 19% |
+| 금속 키링 | 7326.90 | 2.9% | **+25%** (목록 3) | 약 40% | 약 15% |
+| 노트 | 4820.10 | 0% | **+25%** (목록 3) | 약 37.5% | 약 12.5% |
+| 아크릴·플라스틱 소품 | 3926.90 | 5.3% | +7.5% (목록 4A) | 약 25% | 약 18% |
+| 수건 | 6302.60 | 9.1% | +7.5% | 약 29% | 약 22% |
+| 후드티 (면) | 6110.20 | 16.5% | +7.5% | 약 36.5% | 약 29% |
+| 머그 (도자기) | 6912.00 | 9.8% | +7.5% | 약 30% | 약 22% |
+| 볼펜 | 9608.10 | 품목별 | +7.5% | | |
+| **스테인리스 텀블러** | 7323.93 | 2% | **없음** | 약 14.5% | 약 14.5% |
+| **봉제 인형·키링** | 9503.00 | 0% | **없음** | 약 12.5% | 약 12.5% |
+| **우산** | 6601.91 | 0% | **없음** | 약 12.5% | 약 12.5% |
+
+**해석:**
+- **봉제, 텀블러, 우산은 중국산이어도 베트남산과 관세 차이가 없습니다.** 미국 시장에서 이 품목들은 중국 생산의 불리함이 사실상 없습니다.
+- **파우치·가방·거울·키링·노트는 중국산이 25%포인트 더 비쌉니다.** 미국 고객에게 이 품목을 팔 때는 가격 경쟁력이 크게 떨어집니다. 저가 Volume 층이 미국에서 특히 불리한 이유입니다.
+- 크리에이터·팝업 굿즈의 핵심인 봉제 인형이 관세 영향을 거의 안 받는다는 것은 미국 Studio 영업에 유리합니다.
+
+### 8-2. 싱가포르
+| 지표 | 수치 | 출처 · 신뢰도 |
+|---|---|---|
+| 선물 시장 | $3.8B (2026) → $6.81B (2035). 성장 요인으로 기업 구매부서의 직원 보상·고객 유지 예산 확대 | 업계 보도자료 · 낮음 |
+| **"Staple saturation"(흔한 굿즈 포화)** | 로고 박은 펜·토트백·보조배터리가 너무 흔해서 효과가 사라졌고, **기업들이 범용 굿즈를 버리고 큐레이션 선물로 이동** | 같은 보도자료 · 낮음 (단, 방향은 다른 시장 데이터와 일치) |
+| 기업 기프트카드 지출 | 전체의 29.8%, 연 10.2%로 개인보다 빠르게 성장 | Mordor Intelligence · 중간 |
+
+→ **싱가포르는 "가설"에서 "근거 있는 1순위"로 격상.** 범용 굿즈 포화가 프리미엄 맞춤 수요로 넘어가는 신호가 명시적으로 나옵니다.
+
+### 8-3. 일본
+| 지표 | 수치 | 출처 · 신뢰도 |
+|---|---|---|
+| 국내 선물 시장 | **11조 5,650억 엔 (2025), +3.4%** | 야노경제연구소 · 높음 |
+| 법인 선물 | 노벨티·캠페인 등 판촉 용도의 기업 선물이 "활기를 띠고 있다" | 야노경제연구소 『2025 선물 시장 백서』 · 높음 (단, 별도 수치 없음) |
+| 캐릭터 비즈니스 시장 | 2조 8,492억 엔 (2025년도), +2.6% | 야노경제연구소 · 높음 |
+| 방향성 | 기업 선물이 범용 굿즈에서 의미 있는 맞춤·프리미엄으로 이동 | 업계 가이드 · 낮음 |
+
+→ **노벨티(판촉 굿즈)만의 시장 규모는 야노경제연구소·후지경제의 유료 보고서에만 있습니다.** 공개 자료로는 확인 불가.
+
+### 8-4. 태국·말레이시아
+| 지표 | 수치 | 출처 · 신뢰도 |
+|---|---|---|
+| 태국 기프트카드 시장 | $2.92B (2025) → $4.93B (2030), 기업 부문 별도 존재 | 리서치 회사 · 중간 |
+| 말레이시아 기프트카드 시장 | $1.98B (2025), 연 12% 성장 | 리서치 회사 · 중간 |
+| 글로벌 참고 | 기업 선물 중 "경험형 선물"이 연 15.2%로 가장 빠르게 성장 | 리서치 회사 · 낮음 |
+
+→ **두 나라 모두 프리미엄 굿즈 관련 공개 수치 없음.** 기업 선물 예산이 기프트카드로 많이 가는 시장이라, 실물 굿즈는 "카드로 대체할 수 없는 경험"을 줘야 함. 현재로서는 **2순위 유지**, 직접 테스트로 판단.
+
+### 8-5. UAE·사우디
+- 기업 선물 시장 규모는 출처별로 $0.6B~$29B로 차이가 커서 **인용 불가**
+- 고객용 프리미엄 선물 단가: 1인당 300~1,500 디르함(약 $80~$410) (업계 설문 인용, 출처 미확인 · 낮음)
+- 라마단·이드 선물: 사우디가 UAE보다 50% 많음 (중동 기프트 플랫폼 YOUGotaGift · 중간)
+- → **1순위 유지.** 단가 수준이 높은 시장이라는 정성적 근거는 일관됨
+
+### 8-6. 호주·뉴질랜드: 신뢰도 높은 수치 확보
+- 브랜드 굿즈 총지출 **$9B (2025)**: 판촉물 $4B + 라이선스 굿즈 $5B (PPAI·Oxford Economics · 높음)
+- 방향: "물량보다 품질·지속가능성", 지속가능성은 "있으면 좋은 것"에서 "없으면 탈락"으로 (APPA, 상세는 회원 전용)
+- 소기업 중 연간 판촉 예산을 따로 잡는 곳은 29.4%로 감소 → **저가 시장은 위축, 프리미엄은 가능성.** 2순위로 상향
+
+### 8-7. 여전히 공개 자료로 확인 불가능한 것
+| 항목 | 이유 | 해결 방법 |
+|---|---|---|
+| "프리미엄 맞춤 굿즈" 시장 규모 숫자 | 어떤 리서치 회사도 이 범주를 따로 집계하지 않음 | 7장 바텀업 추정 (Vibe Prospecting + ME,O 자체 데이터) |
+| 일본 노벨티 시장 규모 | 야노·후지경제 유료 보고서에만 있음 | 보고서 구매 (수십만 엔대) |
+| 호주 APPA 상세 결과 | 회원 전용 | 회원 가입 또는 생략 |
+| 태국·말레이시아 프리미엄 수요 | 공개 데이터 없음 | 콜드메일 테스트 |
+| 정확한 품목별 관세 | HS 코드 8~10자리 분류는 실물·소재로 결정 | 통관사(관세사)에 대표 품목 분류 의뢰 |
+
+---
+
 ## 출처
+**미국 관세 (공식)**
+- [USITC: China Tariffs list (Section 301, updated July 28, 2026)](https://hts.usitc.gov/reststop/file?release=currentRelease&filename=China+Tariffs)
+- [USITC Harmonized Tariff Schedule search](https://hts.usitc.gov/)
+- [Import Cost Check: US tariff updates December 2026](https://importcostcheck.com/guides/us-tariff-updates/)
+- [Airlift USA: US tariffs on China 2026](https://airliftusa.com/tariff-updates/china)
+
+**싱가포르·태국·말레이시아·일본·중동·호주**
+- [EIN Presswire: Singapore gifting market hits $3.8B, businesses ditching generic merch](https://www.einpresswire.com/article/947651880/as-singapore-s-gifting-market-hits-3-8-billion-businesses-are-ditching-generic-branded-merch-for-curated-gifting)
+- [Mordor Intelligence: Singapore gift card market](https://www.mordorintelligence.com/industry-reports/singapore-gift-card-and-incentive-card-market)
+- [GlobeNewswire: Thailand gift card business report 2026](https://www.globenewswire.com/news-release/2026/02/19/3241004/0/en/Thailand-Gift-Card-Business-Report-2026-A-4-93-Billion-Market-by-2030-from-2-92-Billion-by-2025-Featuring-7-Eleven-Tesco-Big-C-Central-HomePro-Siam-Makro-Gourmet-Market-Tops-Global.html)
+- [Research and Markets: Malaysia gift card market](https://www.researchandmarkets.com/reports/4751518/malaysia-gift-card-and-incentive-card-market)
+- [Dataintelo: Corporate gifting market](https://dataintelo.com/report/corporate-gifting-market)
+- [日本経済新聞: 矢野経済研究所 ギフト市場調査](https://www.nikkei.com/article/DGXZRSP703095_T10C26A2000000/)
+- [矢野経済研究所: 2025 ギフト市場白書](https://www.yano.co.jp/market_reports/C67118700)
+- [Dream News: 矢野経済研究所 ギフト市場プレスリリース](https://www.dreamnews.jp/press/0000341772)
+- [47NEWS: キャラクタービジネス市場](https://x.com/47news_official/status/1944959514387865754)
+- [Orosy: Sourcing Japanese corporate gifts at scale](https://wholesale-portal.orosy.com/en/blog/sourcing-japanese-corporate-gifts-at-scale-playbook/)
+- [Business Corner: YOUGotaGift gifting trends in UAE and KSA](https://businesscorneronline.com/en/2025/02/02/yougotagift-reveals-gifting-trends-in-the-uae-and-ksa/)
+- [The Report Cubes: UAE gifting market](https://www.thereportcubes.com/report-store/gifting-market-in-uae)
+- [PPAI: Branded Merchandise Australia and New Zealand Market Infographic 2025](https://www.ppai.org/wp-content/uploads/2026/09/Branded-Merchandise-Australia-and-New-Zealand-Market-Infographic-2025.pdf)
+- [APPA: Industry research 2025-2026](https://www.appa.com.au/promotional-products/appa-industry-research-2025-2026)
+- [APPA: The sustainability shift in branded merchandise](https://appa.com.au/news/from-nice-to-have-to-deal-breaker-the-sustainability-shift-in-branded-merchandise)
+
 **구매자 행동·판촉물**
 - [PPAI: Leading brands making branded merchandise the centerpiece of marketing strategy](https://www.ppai.org/media-hub/leading-brands-making-branded-merchandise-the-centerpiece-of-marketing-strategy-according-to-new-ppai-data/)
 - [PPAI: Premium Research](https://www.ppai.org/premium-research/)
